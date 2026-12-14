@@ -42,4 +42,6 @@ Me interesan las experiencias web e interactivas: interfaces con HTML, CSS, Java
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/dante-nu%C3%B1ez-a88120310/)
+- Correo: [dantenunez3@gmail.com](mailto:dantenunez3@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/dante-nu%C3%B1ez-a88120310/)
+- [Portfolio](https://dunte142.github.io)
